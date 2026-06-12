@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerakan Bawa Tumbler – RT 13 Kampung Lestari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green-950: #0a2218;
+    --green-900: #1B4332;
+    --green-800: #1e5539;
+    --green-700: #2d6a4f;
+    --green-500: #40916C;
+    --green-400: #52b788;
+    --green-300: #74c69d;
+    --green-200: #95d5b2;
+    --green-100: #b7e4c7;
+    --green-50:  #d8f3dc;
+    --green-10:  #f0faf2;
+    --amber:     #F4A261;
+    --amber-bg:  #fff8f0;
+    --red:       #e63946;
+    --red-bg:    #fff0f1;
+    --blue:      #4361ee;
+    --blue-bg:   #eef2ff;
+    --gray-900:  #111827;
+    --gray-700:  #374151;
+    --gray-500:  #6b7280;
+    --gray-300:  #d1d5db;
+    --gray-100:  #f3f4f6;
+    --gray-50:   #f9fafb;
+    --white:     #ffffff;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+    --shadow-md: 0 4px 16px rgba(0,0,0,.08);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,.10);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: var(--gray-900);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gray-100);
+    padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 15px; color: var(--green-900);
+  }
+  .nav-dot {
+    width: 28px; height: 28px; border-radius: 8px;
+    background: var(--green-900);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .nav-dot svg { width: 16px; height: 16px; fill: var(--white); }
+  .nav-links {
+    display: flex; gap: 4px; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; font-size: 13px; font-weight: 500;
+    color: var(--gray-500); padding: 6px 12px; border-radius: 8px;
+    transition: all .15s;
+  }
+  .nav-links a:hover { background: var(--gray-100); color: var(--gray-900); }
+  @media(max-width:600px) { .nav-links { display: none; } }
+
+  /* ── SECTIONS ── */
+  section { padding: 80px 24px; max-width: 860px; margin: 0 auto; }
+  section.full { max-width: 100%; padding: 80px 0; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--green-900);
+    padding: 0; max-width: 100%;
+    position: relative; overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 860px; margin: 0 auto;
+    padding: 80px 24px 72px;
+    position: relative; z-index: 2;
+  }
+  .hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    opacity: .12;
+    background: var(--green-300);
+  }
+  .hero-orb.a { width: 340px; height: 340px; top: -100px; right: -80px; }
+  .hero-orb.b { width: 200px; height: 200px; bottom: -60px; left: 40px; }
+  .hero-orb.c { width: 120px; height: 120px; top: 40px; right: 220px; opacity: .07; }
+
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.15);
+    color: var(--green-200);
+    font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 100px; margin-bottom: 28px;
+  }
+  .hero-eyebrow span { width: 6px; height: 6px; border-radius: 50%; background: var(--green-300); display: inline-block; }
+
+  .hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900; line-height: 1.08; letter-spacing: -.03em;
+    color: var(--white); margin-bottom: 8px;
+  }
+  .hero h1 em { font-style: normal; color: var(--green-200); }
+  .hero-sub {
+    font-size: 17px; color: rgba(255,255,255,.65);
+    max-width: 520px; margin-bottom: 40px; line-height: 1.65;
+  }
+
+  .hero-stats {
+    display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px;
+  }
+  .hero-stat {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: var(--radius-md);
+    padding: 16px 24px;
+  }
+  .hero-stat-num {
+    font-size: 28px; font-weight: 800; color: var(--white); line-height: 1;
+    margin-bottom: 4px;
+  }
+  .hero-stat-num span { color: var(--amber); }
+  .hero-stat-label { font-size: 12px; color: rgba(255,255,255,.5); }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.1);
+    color: rgba(255,255,255,.5);
+    font-size: 12px; padding: 8px 16px; border-radius: 100px;
+  }
+  .hero-badge svg { width: 14px; height: 14px; opacity: .6; }
+
+  /* ── SECTION HEADERS ── */
+  .section-label {
+    font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--green-500); margin-bottom: 10px;
+  }
+  .section-title {
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 800; letter-spacing: -.025em; line-height: 1.15;
+    color: var(--gray-900); margin-bottom: 12px;
+  }
+  .section-desc {
+    font-size: 15px; color: var(--gray-500); line-height: 1.7;
+    max-width: 580px; margin-bottom: 40px;
+  }
+
+  /* ── PRICE BARS ── */
+  .bars-wrapper { display: flex; flex-direction: column; gap: 14px; }
+  .bar-item { }
+  .bar-meta {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .bar-name { font-size: 13px; font-weight: 500; color: var(--gray-700); }
+  .bar-price { font-size: 13px; font-weight: 700; color: var(--gray-900); }
+  .bar-track {
+    height: 36px; background: var(--gray-100);
+    border-radius: 10px; overflow: hidden; position: relative;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 10px;
+    display: flex; align-items: center; padding-left: 14px;
+    width: 0; transition: width 1s cubic-bezier(.22,1,.36,1);
+    position: relative;
+  }
+  .bar-fill-label {
+    font-size: 11px; font-weight: 700; color: var(--white);
+    white-space: nowrap; opacity: 0; transition: opacity .4s .6s;
+  }
+  .bar-fill.animated .bar-fill-label { opacity: 1; }
+  .bar-badge {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 100px;
+  }
+
+  .bar-best  .bar-fill { background: var(--green-500); }
+  .bar-good  .bar-fill { background: var(--blue); }
+  .bar-med   .bar-fill { background: var(--amber); }
+  .bar-bad   .bar-fill { background: #fb8500; }
+  .bar-worst .bar-fill { background: var(--red); }
+
+  .badge-best  { background: var(--green-50); color: var(--green-700); }
+  .badge-worst { background: var(--red-bg); color: var(--red); }
+
+  /* ── COMPARISON CARDS ── */
+  .compare-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 16px; margin-bottom: 24px;
+  }
+  @media(max-width:580px) { .compare-grid { grid-template-columns: 1fr; } }
+
+  .compare-card {
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    border: 1.5px solid transparent;
+  }
+  .compare-bad  { background: var(--red-bg);   border-color: #ffc0c3; }
+  .compare-good { background: var(--green-10); border-color: var(--green-100); }
+
+  .compare-tag {
+    display: inline-block; font-size: 10px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 100px; margin-bottom: 14px;
+  }
+  .compare-bad  .compare-tag { background: var(--red-bg); color: var(--red); border: 1px solid #ffc0c3; }
+  .compare-good .compare-tag { background: var(--green-50); color: var(--green-700); border: 1px solid var(--green-200); }
+
+  .compare-card h3 {
+    font-size: 16px; font-weight: 700; margin-bottom: 6px;
+  }
+  .compare-bad  h3 { color: #c1121f; }
+  .compare-good h3 { color: var(--green-800); }
+
+  .compare-sub {
+    font-size: 13px; margin-bottom: 20px;
+  }
+  .compare-bad  .compare-sub { color: #e63946; }
+  .compare-good .compare-sub { color: var(--green-500); }
+
+  .compare-rows { display: flex; flex-direction: column; gap: 10px; }
+  .compare-row {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px;
+  }
+  .compare-row-label { color: var(--gray-500); }
+  .compare-row-val   { font-weight: 600; color: var(--gray-900); }
+  .compare-row-val.loss  { color: var(--red); }
+  .compare-row-val.gain  { color: var(--green-700); }
+
+  .saving-banner {
+    background: var(--green-900); border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .saving-banner-left h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 900; letter-spacing: -.03em; color: var(--white);
+    margin-bottom: 4px;
+  }
+  .saving-banner-left h2 span { color: var(--amber); }
+  .saving-banner-left p { font-size: 13px; color: rgba(255,255,255,.5); }
+  .saving-pct {
+    background: var(--amber);
+    color: var(--green-900);
+    font-size: 22px; font-weight: 900;
+    padding: 14px 22px; border-radius: var(--radius-md);
+    white-space: nowrap;
+  }
+
+  /* ── MYTH SECTION ── */
+  .myth-bg {
+    background: var(--amber-bg);
+    max-width: 100%; padding: 80px 24px;
+  }
+  .myth-inner { max-width: 860px; margin: 0 auto; }
+
+  .myth-cards {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 14px; margin-bottom: 24px;
+  }
+  @media(max-width:600px) { .myth-cards { grid-template-columns: 1fr; } }
+
+  .myth-card {
+    background: var(--white); border-radius: var(--radius-md);
+    padding: 22px 20px; border: 1px solid #fde8cc;
+    box-shadow: var(--shadow-sm);
+  }
+  .myth-card-label {
+    font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--amber); margin-bottom: 10px;
+  }
+  .myth-card-val {
+    font-size: 24px; font-weight: 800; color: var(--gray-900); margin-bottom: 4px;
+  }
+  .myth-card-sub { font-size: 12px; color: var(--gray-500); }
+
+  .myth-conclusion {
+    background: var(--white); border-radius: var(--radius-md);
+    padding: 18px 22px;
+    border: 1px solid #fde8cc;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .myth-icon {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: #fff1e0; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .myth-conclusion p { font-size: 13px; color: var(--gray-700); font-weight: 500; }
+  .myth-conclusion strong { color: var(--gray-900); }
+
+  /* ── TABLE ── */
+  .table-wrap { overflow-x: auto; border-radius: var(--radius-lg); border: 1px solid var(--gray-200); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead tr { background: var(--gray-900); }
+  thead th {
+    color: var(--white); font-size: 11px; font-weight: 600; letter-spacing: .06em;
+    text-transform: uppercase; padding: 14px 18px; text-align: left; white-space: nowrap;
+  }
+  tbody tr { border-bottom: 1px solid var(--gray-100); transition: background .12s; }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: var(--gray-50); }
+  tbody td { padding: 14px 18px; color: var(--gray-700); }
+  tbody td:first-child { font-weight: 500; color: var(--gray-900); }
+  .tbl-best  { background: #edfcf2; }
+  .tbl-badge {
+    display: inline-block; font-size: 10px; font-weight: 700;
+    padding: 3px 9px; border-radius: 100px; white-space: nowrap;
+  }
+  .tbl-badge.b-green { background: var(--green-50); color: var(--green-700); }
+  .tbl-badge.b-blue  { background: var(--blue-bg); color: var(--blue); }
+  .tbl-badge.b-amber { background: #fff3e0; color: #b45309; }
+  .tbl-badge.b-orange{ background: #fff0e0; color: #9c4221; }
+  .tbl-badge.b-red   { background: var(--red-bg); color: var(--red); }
+
+  /* ── BENEFITS ── */
+  .benefits-grid {
+    display: grid; grid-template-columns: repeat(3,1fr); gap: 16px;
+  }
+  @media(max-width:640px) { .benefits-grid { grid-template-columns: 1fr; } }
+
+  .benefit-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .benefit-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+  .benefit-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 18px; font-size: 22px;
+  }
+  .benefit-icon.green { background: var(--green-50); }
+  .benefit-icon.blue  { background: var(--blue-bg); }
+  .benefit-icon.amber { background: #fff3e0; }
+
+  .benefit-card h3 {
+    font-size: 15px; font-weight: 700; color: var(--gray-900);
+    margin-bottom: 8px;
+  }
+  .benefit-card p { font-size: 13px; color: var(--gray-500); line-height: 1.65; }
+
+  /* ── STEPS ── */
+  .steps { display: flex; flex-direction: column; gap: 0; }
+  .step {
+    display: flex; gap: 20px; position: relative; padding-bottom: 32px;
+  }
+  .step:last-child { padding-bottom: 0; }
+  .step-left { display: flex; flex-direction: column; align-items: center; }
+  .step-num {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--green-900); color: var(--white);
+    font-size: 14px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; z-index: 1;
+  }
+  .step-line {
+    width: 2px; flex: 1; background: var(--green-100);
+    margin-top: 8px;
+  }
+  .step:last-child .step-line { display: none; }
+  .step-body { padding-top: 4px; }
+  .step-body h4 { font-size: 15px; font-weight: 700; color: var(--gray-900); margin-bottom: 4px; }
+  .step-body p  { font-size: 13px; color: var(--gray-500); line-height: 1.65; }
+
+  /* ── CALCULATOR ── */
+  .calc-bg {
+    background: var(--green-10);
+    max-width: 100%; padding: 80px 24px;
+    border-top: 1px solid var(--green-100);
+    border-bottom: 1px solid var(--green-100);
+  }
+  .calc-inner { max-width: 860px; margin: 0 auto; }
+
+  .calc-card {
+    background: var(--white); border-radius: var(--radius-xl);
+    padding: 36px 32px; border: 1px solid var(--green-100);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  @media(max-width:600px) { .calc-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+  .calc-label {
+    font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--gray-500); margin-bottom: 8px; display: block;
+  }
+  .calc-row { margin-bottom: 24px; }
+
+  .range-wrap { position: relative; }
+  input[type="range"] {
+    -webkit-appearance: none; width: 100%; height: 4px;
+    background: var(--gray-200); border-radius: 2px; outline: none;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px; height: 20px; border-radius: 50%;
+    background: var(--green-900); border: 3px solid var(--white);
+    box-shadow: 0 0 0 1.5px var(--green-500);
+    cursor: pointer;
+  }
+  .range-val {
+    font-size: 26px; font-weight: 800; color: var(--gray-900);
+    margin-bottom: 4px;
+  }
+  .range-val span { font-size: 15px; font-weight: 500; color: var(--gray-500); }
+
+  .calc-result { display: flex; flex-direction: column; justify-content: center; }
+  .result-card {
+    background: var(--green-900); border-radius: var(--radius-lg);
+    padding: 28px 24px; margin-bottom: 16px;
+  }
+  .result-label { font-size: 12px; color: rgba(255,255,255,.5); margin-bottom: 6px; }
+  .result-num {
+    font-size: clamp(28px, 4vw, 38px); font-weight: 900;
+    color: var(--white); letter-spacing: -.02em; margin-bottom: 4px;
+  }
+  .result-num span { color: var(--amber); }
+  .result-sub { font-size: 12px; color: rgba(255,255,255,.4); }
+
+  .result-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 0; border-bottom: 1px solid var(--gray-100);
+    font-size: 13px;
+  }
+  .result-row:last-child { border-bottom: none; }
+  .result-row-label { color: var(--gray-500); }
+  .result-row-val   { font-weight: 600; }
+  .result-row-val.green { color: var(--green-700); }
+  .result-row-val.red   { color: var(--red); }
+
+  /* ── CLOSING ── */
+  .closing {
+    background: var(--green-900);
+    max-width: 100%; padding: 80px 24px;
+    text-align: center; position: relative; overflow: hidden;
+  }
+  .closing-inner { max-width: 600px; margin: 0 auto; position: relative; z-index: 2; }
+  .closing-orb {
+    position: absolute; border-radius: 50%; background: var(--green-700); opacity: .25;
+  }
+  .closing-orb.a { width: 280px; height: 280px; top: -100px; left: -80px; }
+  .closing-orb.b { width: 200px; height: 200px; bottom: -80px; right: -60px; }
+
+  .closing h2 {
+    font-size: clamp(24px, 4vw, 36px); font-weight: 900;
+    color: var(--white); letter-spacing: -.03em; margin-bottom: 16px; line-height: 1.1;
+  }
+  .closing h2 em { font-style: normal; color: var(--green-200); }
+  .closing p {
+    font-size: 15px; color: rgba(255,255,255,.6);
+    line-height: 1.7; margin-bottom: 36px;
+  }
+  .closing-badges {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
+  }
+  .closing-badge {
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.15);
+    color: rgba(255,255,255,.7);
+    font-size: 12px; font-weight: 500;
+    padding: 8px 16px; border-radius: 100px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    padding: 24px; text-align: center;
+    font-size: 12px; color: var(--gray-400);
+    border-top: 1px solid var(--gray-100);
+  }
+
+  /* ── LATAR BELAKANG NARRATIVE ── */
+  .latar-bg {
+    background: var(--gray-50);
+    border-top: 1px solid var(--gray-100);
+    border-bottom: 1px solid var(--gray-100);
+    max-width: 100%; padding: 80px 24px;
+  }
+  .latar-inner { max-width: 860px; margin: 0 auto; }
+
+  .latar-grid {
+    display: grid; grid-template-columns: 1fr 2fr; gap: 56px; align-items: start;
+  }
+  @media(max-width:640px) { .latar-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+  .latar-left { position: sticky; top: 76px; }
+  .latar-quote {
+    font-size: 15px; font-weight: 600; color: var(--green-700);
+    line-height: 1.6; font-style: italic;
+    border-left: 3px solid var(--green-400);
+    padding-left: 18px; margin-bottom: 24px;
+  }
+  .latar-context-chips {
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .latar-chip {
+    display: flex; align-items: flex-start; gap: 10px;
+    background: var(--white); border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm); padding: 12px 14px;
+  }
+  .latar-chip-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+  .latar-chip-text { font-size: 12px; color: var(--gray-500); line-height: 1.5; }
+  .latar-chip-text strong { color: var(--gray-900); display: block; margin-bottom: 2px; font-size: 12px; }
+
+  .latar-right { }
+  .latar-para {
+    font-size: 15px; color: var(--gray-700); line-height: 1.85;
+    margin-bottom: 20px;
+  }
+  .latar-para:last-child { margin-bottom: 0; }
+  .latar-para strong { color: var(--gray-900); font-weight: 600; }
+  .latar-highlight {
+    background: var(--green-10);
+    border: 1px solid var(--green-100);
+    border-radius: var(--radius-md);
+    padding: 20px 22px; margin-top: 28px;
+  }
+  .latar-highlight p {
+    font-size: 14px; color: var(--green-800);
+    line-height: 1.7; font-weight: 500;
+  }
+
+  /* ── UTILS ── */
+  .divider {
+    height: 1px; background: var(--gray-100);
+    max-width: 860px; margin: 0 auto;
+  }
+
+  .fade-up {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity .6s, transform .6s;
+  }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+  @media(prefers-reduced-motion: reduce) {
+    .fade-up { opacity: 1; transform: none; }
+    .bar-fill { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <div class="nav-dot">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7 3C7 3 7 8 12 10C17 8 17 3 17 3L12 1L7 3Z"/>
+        <path d="M12 10V21M9 21H15" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    RT 13 Kampung Lestari
+  </div>
+  <ul class="nav-links">
+    <li><a href="#latar">Latar Belakang</a></li>
+    <li><a href="#harga">Harga</a></li>
+    <li><a href="#simulasi">Simulasi</a></li>
+    <li><a href="#mitos">Mitos</a></li>
+    <li><a href="#kalkulator">Kalkulator</a></li>
+    <li><a href="#cara">Cara Ikut</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero full" id="home">
+  <div class="hero-inner">
+    <div class="hero-orb a"></div>
+    <div class="hero-orb b"></div>
+    <div class="hero-orb c"></div>
+    <div class="hero-eyebrow">
+      <span></span>Program Kampung Lestari Berkelanjutan
+    </div>
+    <h1>Gerakan<br><em>Bawa Tumbler</em></h1>
+    <p class="hero-sub">
+      Solusi cerdas menghadapi lonjakan harga plastik kemasan. Hemat biaya, kurangi sampah, jaga lingkungan Taman Lestari untuk anak-cucu kita.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span>18×</span></div>
+        <div class="hero-stat-label">lebih boros pakai botol kemasan</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">Rp <span>130.000</span></div>
+        <div class="hero-stat-label">dihemat tuan rumah per sarasehan</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span>92,8%</span></div>
+        <div class="hero-stat-label">penghematan biaya konsumsi air</div>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Didukung Kecamatan &amp; Pemkot Semarang
+    </div>
+  </div>
+</section>
+
+<!-- LATAR BELAKANG -->
+<div class="latar-bg full" id="latar">
+  <div class="latar-inner">
+    <div class="fade-up" style="margin-bottom:40px;">
+      <div class="section-label">Latar Belakang</div>
+      <h2 class="section-title">Mengapa program ini sangat bermanfaat?</h2>
+    </div>
+    <div class="latar-grid">
+      <div class="latar-left fade-up">
+        <p class="latar-quote">"Kemajuan kampung kita bukan dari seberapa mewah air kemasan di meja, tapi dari seberapa dewasa kita berpikir bersama."</p>
+        <div class="latar-context-chips">
+          <div class="latar-chip">
+            <div class="latar-chip-icon">⛽</div>
+            <div class="latar-chip-text">
+              <strong>Kenaikan BBM bersubsidi</strong>
+              Memicu lonjakan harga bahan baku plastik kemasan di pasaran
+            </div>
+          </div>
+          <div class="latar-chip">
+            <div class="latar-chip-icon">📈</div>
+            <div class="latar-chip-text">
+              <strong>Harga plastik naik ~50%</strong>
+              Langsung berdampak pada melonjaknya harga semua produk AMDK
+            </div>
+          </div>
+          <div class="latar-chip">
+            <div class="latar-chip-icon">💸</div>
+            <div class="latar-chip-text">
+              <strong>Iuran RT tetap</strong>
+              Komitmen menjaga agenda lingkungan tanpa menambah beban warga
+            </div>
+          </div>
+          <div class="latar-chip">
+            <div class="latar-chip-icon">🏠</div>
+            <div class="latar-chip-text">
+              <strong>Beban tuan rumah sarasehan</strong>
+              Selama ini menanggung biaya air kemasan sendiri, ratusan ribu per acara
+            </div>
+          </div>
+          <div class="latar-chip">
+            <div class="latar-chip-icon">🌿</div>
+            <div class="latar-chip-text">
+              <strong>Komitmen kurangi sampah plastik sekali pakai</strong>
+              Selaras imbauan Kecamatan &amp; Pemkot Semarang untuk menekan timbulan sampah plastik dari tingkat RT
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="latar-right fade-up">
+        <p class="latar-para">
+          Kita semua merasakan bahwa situasi ekonomi saat ini sedang tidak menentu. Beban dapur kita semakin terasa dengan adanya <strong>kenaikan harga BBM bersubsidi</strong> baru-baru ini, yang kemudian memicu lonjakan harga bahan plastik di pasaran hingga hampir <strong>50% lebih mahal</strong>. Di sisi lain, kita juga berkomitmen untuk menjaga kelangsungan agenda lingkungan dengan iuran RT yang nilainya tetap.
+        </p>
+        <p class="latar-para">
+          Imbas dari mahalnya bahan baku plastik ini membuat harga Air Minum Dalam Kemasan (AMDK) ikut merangkak naik. Jika kita terus bertahan menyediakan air kemasan setiap kali ada forum warga atau sarasehan di lingkungan Taman Lestari, hal tersebut menjadi <strong>sangat konsumtif</strong> dan menimbulkan tumpukan sampah plastik yang sia-sia.
+        </p>
+        <p class="latar-para">
+          Agar uang iuran yang kita kumpulkan setiap bulan bisa dialokasikan secara maksimal untuk pembangunan dan kegiatan ke-RT-an yang lebih bermanfaat, serta <strong>meringankan beban finansial bapak-bapak yang ketempatan menjadi tuan rumah sarasehan</strong>, kami merumuskan sebuah solusi bersama.
+        </p>
+        <p class="latar-para">
+          Melalui program gerakan membawa tumbler mandiri ini, kita bisa memangkas biaya konsumsi secara drastis. Program ini hadir sebagai solusi nyata yang bersanding langsung dengan program rintisan <strong>Kampung Lestari Berkelanjutan</strong> kita — selaras dengan imbauan pihak Kecamatan dan Pemkot Semarang untuk menekan timbulan sampah plastik dari tingkat RT.
+        </p>
+        <div class="latar-highlight">
+          <p>
+            💡 <strong>Intinya sederhana:</strong> dengan beralih dari air botolan kemasan ke galon isi ulang — dan setiap warga membawa tumbler dari rumah — kita bisa menghemat hingga <strong>Rp 130.000 per sarasehan</strong>, menghilangkan puluhan sampah botol plastik setiap acara, dan memastikan tidak ada satu tetes pun air yang terbuang sia-sia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HARGA -->
+<section id="harga">
+  <div class="fade-up">
+    <div class="section-label">Data Harga</div>
+    <h2 class="section-title">Berapa sesungguhnya harga air yang kita beli?</h2>
+    <p class="section-desc">
+      Kenaikan BBM memicu lonjakan harga plastik hingga 50%. Biaya yang kita bayar saat membeli AMDK sebenarnya lebih banyak untuk kemasan plastiknya daripada airnya sendiri.
+    </p>
+  </div>
+  <div class="bars-wrapper fade-up" id="bars">
+    <div class="bar-item bar-best">
+      <div class="bar-meta">
+        <span class="bar-name">💧 Galon Isi Ulang / Non-Aqua</span>
+        <span class="bar-price">Rp 263 / liter</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" data-pct="5.4">
+          <span class="bar-fill-label">Rp 263/L</span>
+        </div>
+        <span class="bar-badge badge-best">Paling Hemat</span>
+      </div>
+    </div>
+    <div class="bar-item bar-good">
+      <div class="bar-meta">
+        <span class="bar-name">💧 Galon Aqua Premium</span>
+        <span class="bar-price">Rp 1.158 / liter</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" data-pct="23.8">
+          <span class="bar-fill-label">Rp 1.158/L</span>
+        </div>
+      </div>
+    </div>
+    <div class="bar-item bar-med">
+      <div class="bar-meta">
+        <span class="bar-name">📦 AMDK Gelas Club (per dus)</span>
+        <span class="bar-price">Rp 2.651 / liter</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" data-pct="54.5">
+          <span class="bar-fill-label">Rp 2.651/L</span>
+        </div>
+      </div>
+    </div>
+    <div class="bar-item bar-bad">
+      <div class="bar-meta">
+        <span class="bar-name">📦 AMDK Gelas Aqua (per dus)</span>
+        <span class="bar-price">Rp 3.977 / liter</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" data-pct="81.8">
+          <span class="bar-fill-label">Rp 3.977/L</span>
+        </div>
+      </div>
+    </div>
+    <div class="bar-item bar-worst">
+      <div class="bar-meta">
+        <span class="bar-name">🍶 Botol Le Minerale 600ml (per dus)</span>
+        <span class="bar-price">Rp 4.861 / liter</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" data-pct="100">
+          <span class="bar-fill-label">Rp 4.861/L — 18× lebih mahal!</span>
+        </div>
+        <span class="bar-badge badge-worst">Termahal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SIMULASI -->
+<section id="simulasi">
+  <div class="fade-up">
+    <div class="section-label">Simulasi Biaya</div>
+    <h2 class="section-title">Apa yang terjadi saat sarasehan warga?</h2>
+    <p class="section-desc">
+      Bandingkan dua skenario yang dialami tuan rumah setiap kali mengadakan sarasehan di Taman Lestari.
+    </p>
+  </div>
+  <div class="compare-grid fade-up">
+    <div class="compare-card compare-bad">
+      <span class="compare-tag">❌ Skenario A</span>
+      <h3>Pakai Air Botolan Kemasan</h3>
+      <p class="compare-sub">2 kardus botol Le Minerale 600ml</p>
+      <div class="compare-rows">
+        <div class="compare-row">
+          <span class="compare-row-label">Modal beli</span>
+          <span class="compare-row-val">Rp 140.000</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Botol tersisa (perkiraan)</span>
+          <span class="compare-row-val">~16 botol</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Sampah plastik dihasilkan</span>
+          <span class="compare-row-val loss">48 botol</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Hasil jual rongsok</span>
+          <span class="compare-row-val loss">≈ Rp 2.500</span>
+        </div>
+        <div class="compare-row" style="border-top:1px solid #ffc0c3; padding-top:10px; margin-top:4px;">
+          <span class="compare-row-label" style="font-weight:600; color:#c1121f">Kerugian nyata</span>
+          <span class="compare-row-val loss" style="font-size:16px">Rp 137.500</span>
+        </div>
+      </div>
+    </div>
+    <div class="compare-card compare-good">
+      <span class="compare-tag">✅ Skenario B</span>
+      <h3>Galon Isi Ulang + Tumbler Warga</h3>
+      <p class="compare-sub">2 galon isi ulang (38 liter)</p>
+      <div class="compare-rows">
+        <div class="compare-row">
+          <span class="compare-row-label">Modal beli</span>
+          <span class="compare-row-val">Rp 10.000</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Air tersisa</span>
+          <span class="compare-row-val gain">tetap bisa dipakai</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Sampah plastik dihasilkan</span>
+          <span class="compare-row-val gain">0 botol</span>
+        </div>
+        <div class="compare-row">
+          <span class="compare-row-label">Sisa galon untuk keluarga</span>
+          <span class="compare-row-val gain">ya, gratis</span>
+        </div>
+        <div class="compare-row" style="border-top:1px solid var(--green-100); padding-top:10px; margin-top:4px;">
+          <span class="compare-row-label" style="font-weight:600; color:var(--green-800)">Total hemat</span>
+          <span class="compare-row-val gain" style="font-size:16px">Rp 130.000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="saving-banner fade-up">
+    <div class="saving-banner-left">
+      <h2>Hemat <span>Rp 130.000</span><br>tiap sarasehan</h2>
+      <p>Cukup beli 2 galon isi ulang seharga Rp 10.000 — bukan Rp 140.000</p>
+    </div>
+    <div class="saving-pct">92,8% lebih hemat</div>
+  </div>
+</section>
+
+<!-- MITOS -->
+<div class="myth-bg full" id="mitos">
+  <div class="myth-inner">
+    <div class="fade-up">
+      <div class="section-label">Membongkar Mitos</div>
+      <h2 class="section-title">"Sampah botol bisa dijual rongsok — balik modal dong?"</h2>
+      <p class="section-desc">
+        Mari hitung faktanya. Banyak yang mengira sampah botol plastik bekas bisa menutup biaya pembelian. Ini tidak sesuai kenyataan.
+      </p>
+    </div>
+    <div class="myth-cards fade-up">
+      <div class="myth-card">
+        <div class="myth-card-label">Harga rongsok plastik</div>
+        <div class="myth-card-val">Rp 2.000–3.000</div>
+        <div class="myth-card-sub">per kilogram bersih</div>
+      </div>
+      <div class="myth-card">
+        <div class="myth-card-label">Botol per kilogram</div>
+        <div class="myth-card-val">40–50 botol</div>
+        <div class="myth-card-sub">bobot per botol sangat ringan</div>
+      </div>
+      <div class="myth-card">
+        <div class="myth-card-label">Nilai 2 kardus botol bekas</div>
+        <div class="myth-card-val" style="color:var(--red)">≈ Rp 2.500</div>
+        <div class="myth-card-sub">dari modal beli Rp 140.000</div>
+      </div>
+    </div>
+    <div class="myth-conclusion fade-up">
+      <div class="myth-icon">⚠️</div>
+      <p><strong>Kesimpulan:</strong> Dari modal Rp 140.000, nilai sampah botol hanya Rp 2.500 di tukang loak. Kita rugi <strong>Rp 137.500</strong> setiap sarasehan. Menjual rongsok <em>sama sekali tidak</em> menutup biaya beli.</p>
+    </div>
+  </div>
+</div>
+
+<!-- TABLE -->
+<section>
+  <div class="fade-up">
+    <div class="section-label">Tabel Lengkap</div>
+    <h2 class="section-title">Bandingan semua pilihan air minum</h2>
+    <p class="section-desc">Data lengkap harga, volume, dan efisiensi dari semua pilihan air yang tersedia.</p>
+  </div>
+  <div class="table-wrap fade-up">
+    <table>
+      <thead>
+        <tr>
+          <th>Jenis Air</th>
+          <th>Volume</th>
+          <th>Harga</th>
+          <th>Harga / Liter</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="tbl-best">
+          <td>Galon Isi Ulang / Non-Aqua</td>
+          <td>19 L/galon</td>
+          <td>Rp 5.000</td>
+          <td><strong>Rp 263</strong></td>
+          <td><span class="tbl-badge b-green">Paling Hemat</span></td>
+        </tr>
+        <tr>
+          <td>Galon Aqua Premium</td>
+          <td>19 L/galon</td>
+          <td>Rp 22.000</td>
+          <td>Rp 1.158</td>
+          <td><span class="tbl-badge b-blue">Cukup Hemat</span></td>
+        </tr>
+        <tr>
+          <td>AMDK Gelas Club</td>
+          <td>10,56 L/dus</td>
+          <td>Rp 28.000</td>
+          <td>Rp 2.651</td>
+          <td><span class="tbl-badge b-amber">Kurang Efisien</span></td>
+        </tr>
+        <tr>
+          <td>AMDK Gelas Aqua</td>
+          <td>10,56 L/dus</td>
+          <td>Rp 42.000</td>
+          <td>Rp 3.977</td>
+          <td><span class="tbl-badge b-orange">Konsumtif</span></td>
+        </tr>
+        <tr>
+          <td>Botol Le Minerale 600ml</td>
+          <td>14,40 L/dus</td>
+          <td>Rp 70.000</td>
+          <td>Rp 4.861</td>
+          <td><span class="tbl-badge b-red">Sangat Boros</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BENEFITS -->
+<section>
+  <div class="fade-up">
+    <div class="section-label">Manfaat Program</div>
+    <h2 class="section-title">Tiga alasan kuat mendukung gerakan ini</h2>
+    <p class="section-desc">Program tumbler bukan sekadar hemat uang — ini investasi jangka panjang untuk warga dan lingkungan kita.</p>
+  </div>
+  <div class="benefits-grid fade-up">
+    <div class="benefit-card">
+      <div class="benefit-icon green">💰</div>
+      <h3>Hemat Kas RT &amp; Tuan Rumah</h3>
+      <p>Penghematan Rp 130.000 per sarasehan. Uang kas RT bisa dialokasikan ke pembangunan dan kegiatan warga yang lebih bermanfaat.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon blue">♻️</div>
+      <h3>Kurangi Sampah Plastik</h3>
+      <p>Setiap sarasehan dengan botol menghasilkan puluhan sampah plastik. Dengan tumbler, nol sampah botol. Selaras program Pemkot Semarang.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon amber">✨</div>
+      <h3>Efisien &amp; Fleksibel</h3>
+      <p>Warga ambil sesuai kapasitas tumbler. Tidak ada air terbuang setengah. Sisa galon langsung berguna untuk keluarga tuan rumah.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<div class="calc-bg full" id="kalkulator">
+  <div class="calc-inner">
+    <div class="fade-up">
+      <div class="section-label">Kalkulator Hemat</div>
+      <h2 class="section-title">Hitung sendiri penghematannya</h2>
+      <p class="section-desc">Sesuaikan jumlah peserta dan frekuensi sarasehan untuk melihat berapa besar yang bisa dihemat.</p>
+    </div>
+    <div class="calc-card fade-up">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="calc-row">
+            <span class="calc-label">Jumlah peserta sarasehan</span>
+            <div class="range-val"><span id="pesertaVal">25</span> <span>orang</span></div>
+            <div class="range-wrap">
+              <input type="range" id="peserta" min="10" max="60" value="25" step="1">
+            </div>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">Frekuensi sarasehan per tahun</span>
+            <div class="range-val"><span id="frekuensiVal">12</span> <span>kali/tahun</span></div>
+            <div class="range-wrap">
+              <input type="range" id="frekuensi" min="4" max="52" value="12" step="1">
+            </div>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">Pilih air kemasan pembanding</span>
+            <select id="jenis" style="width:100%; padding:10px 14px; border-radius:var(--radius-sm); border:1px solid var(--gray-300); font-family:inherit; font-size:14px; color:var(--gray-900); background:var(--white); cursor:pointer; outline:none; margin-top:8px;">
+              <option value="70000">Botol Le Minerale 600ml (Rp 70.000/dus)</option>
+              <option value="42000">AMDK Gelas Aqua (Rp 42.000/dus)</option>
+              <option value="28000">AMDK Gelas Club (Rp 28.000/dus)</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-result">
+          <div class="result-card">
+            <div class="result-label">Penghematan per tahun</div>
+            <div class="result-num" id="hematTahunan">Rp <span>1.680.000</span></div>
+            <div class="result-sub" id="hematSub">12 sarasehan × Rp 140.000</div>
+          </div>
+          <div class="result-row">
+            <span class="result-row-label">Biaya pakai kemasan</span>
+            <span class="result-row-val red" id="biayaKemasan">Rp 140.000/sarasehan</span>
+          </div>
+          <div class="result-row">
+            <span class="result-row-label">Biaya pakai galon</span>
+            <span class="result-row-val">Rp 10.000/sarasehan</span>
+          </div>
+          <div class="result-row">
+            <span class="result-row-label">Hemat per sarasehan</span>
+            <span class="result-row-val green" id="hematSarasehan">Rp 130.000</span>
+          </div>
+          <div class="result-row">
+            <span class="result-row-label">Botol plastik dihindari/tahun</span>
+            <span class="result-row-val green" id="botolDihindari">576 botol</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARA IKUT -->
+<section id="cara">
+  <div class="fade-up">
+    <div class="section-label">Cara Ikut</div>
+    <h2 class="section-title">Simpel. Tiga langkah saja.</h2>
+    <p class="section-desc">Tidak perlu persiapan khusus. Cukup ingat satu hal: bawa tumbler dari rumah.</p>
+  </div>
+  <div class="steps fade-up">
+    <div class="step">
+      <div class="step-left">
+        <div class="step-num">1</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-body">
+        <h4>Siapkan tumbler dari rumah</h4>
+        <p>Sebelum berangkat sarasehan, isi atau bawa tumbler/botol minum isi ulang milikmu. Tumbler apapun bisa — tidak perlu yang mewah.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-left">
+        <div class="step-num">2</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-body">
+        <h4>Isi di galon yang tersedia</h4>
+        <p>Tuan rumah menyediakan galon isi ulang. Ambil air sesuai kapasitas tumblermu — tidak kurang, tidak berlebih.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-left">
+        <div class="step-num">3</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-body">
+        <h4>Habiskan &amp; pulang bebas sampah</h4>
+        <p>Tidak ada botol plastik tersisa, tidak ada air terbuang, tidak ada sampah. Tuan rumah pun lega karena sisa galon bisa dipakai keluarga.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-left">
+        <div class="step-num">4</div>
+      </div>
+      <div class="step-body">
+        <h4>Ajak tetangga bergabung</h4>
+        <p>Ceritakan manfaatnya ke tetangga dan keluarga. Semakin kompak warga RT 13, semakin besar dampaknya untuk Kampung Lestari kita.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<div class="closing full">
+  <div class="closing-orb a"></div>
+  <div class="closing-orb b"></div>
+  <div class="closing-inner">
+    <h2>Ini bukan soal gengsi.<br><em>Ini soal kesadaran bersama.</em></h2>
+    <p>
+      Kemajuan Kampung Lestari tidak diukur dari seberapa mewah air kemasan bermerek yang berjejer di meja, melainkan dari seberapa dewasa kita berpikir. Membawa tumbler dari rumah adalah bukti bahwa warga RT 13 adalah warga yang cerdas, kompak bergotong-royong, dan beradab.
+    </p>
+    <div class="closing-badges">
+      <span class="closing-badge">🏘 RT 13 Kampung Lestari</span>
+      <span class="closing-badge">🌿 Taman Lestari, Semarang</span>
+      <span class="closing-badge">✅ Didukung Pemkot Semarang</span>
+      <span class="closing-badge">♻️ Zero Waste Sarasehan</span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Program Gerakan Bawa Tumbler · RT 13 Kampung Lestari · Taman Lestari, Semarang · 2025</p>
+</footer>
+
+<script>
+  // ── Scroll-triggered bar animation ──
+  const bars = document.querySelectorAll('.bar-fill');
+  const barsSection = document.getElementById('bars');
+
+  function animateBars() {
+    bars.forEach(bar => {
+      const pct = bar.dataset.pct;
+      bar.style.width = pct + '%';
+      bar.classList.add('animated');
+    });
+  }
+
+  const barObserver = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      setTimeout(animateBars, 100);
+      barObserver.disconnect();
+    }
+  }, { threshold: 0.3 });
+  barObserver.observe(barsSection);
+
+  // ── Fade-up on scroll ──
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const fadeObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+
+  // ── Calculator ──
+  const pesertaInput   = document.getElementById('peserta');
+  const frekuensiInput = document.getElementById('frekuensi');
+  const jenisSelect    = document.getElementById('jenis');
+
+  const pesertaVal   = document.getElementById('pesertaVal');
+  const frekuensiVal = document.getElementById('frekuensiVal');
+
+  const hematTahunan  = document.getElementById('hematTahunan');
+  const hematSub      = document.getElementById('hematSub');
+  const biayaKemasan  = document.getElementById('biayaKemasan');
+  const hematSarasehan= document.getElementById('hematSarasehan');
+  const botolDihindari= document.getElementById('botolDihindari');
+
+  function fmt(n) {
+    return 'Rp ' + Math.round(n).toLocaleString('id-ID');
+  }
+
+  function calcUpdate() {
+    const peserta   = parseInt(pesertaInput.value);
+    const frekuensi = parseInt(frekuensiInput.value);
+    const hargaDus  = parseInt(jenisSelect.value);
+
+    pesertaVal.textContent   = peserta;
+    frekuensiVal.textContent = frekuensi;
+
+    // Estimate kardus needed: 1 dus covers ~20 orang (gelas) or ~14 orang (botol)
+    const litersPerDus = hargaDus === 70000 ? 14.4 : 10.56;
+    const literPerOrang = 0.3; // ~300ml per orang per sarasehan
+    const litersNeeded = peserta * literPerOrang;
+    const dusNeeded = Math.ceil(litersNeeded / litersPerDus);
+    const biayaKemasDpS = dusNeeded * hargaDus;
+    const biayaGalonPS  = 10000; // 2 galon
+    const hemat = biayaKemasDpS - biayaGalonPS;
+    const hematPerTahun = hemat * frekuensi;
+
+    // Bottles avoided: each dus has different amount
+    const botolPerDus = hargaDus === 70000 ? 24 : (hargaDus === 42000 ? 48 : 48);
+    const totalBotol  = dusNeeded * botolPerDus * frekuensi;
+
+    hematTahunan.innerHTML  = fmt(hematPerTahun < 0 ? 0 : hematPerTahun);
+    hematSub.textContent    = `${frekuensi} sarasehan × ${fmt(hemat).replace('Rp ','')} hemat/sarasehan`;
+    biayaKemasan.textContent= fmt(biayaKemasDpS) + '/sarasehan';
+    hematSarasehan.textContent = fmt(hemat > 0 ? hemat : 0);
+    botolDihindari.textContent = totalBotol.toLocaleString('id-ID') + ' botol';
+  }
+
+  pesertaInput.addEventListener('input', calcUpdate);
+  frekuensiInput.addEventListener('input', calcUpdate);
+  jenisSelect.addEventListener('change', calcUpdate);
+  calcUpdate();
+
+  // ── Active nav link on scroll ──
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 80) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#'+current
+        ? 'var(--green-900)' : '';
+      a.style.background = a.getAttribute('href') === '#'+current
+        ? 'var(--green-10)' : '';
+    });
+  }, { passive: true });
+</script>
+</body>
+</html>
+HTMLEOF
